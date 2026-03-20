@@ -1,0 +1,17 @@
+# Secrets
+.env
+.mcp.json
+credentials.json
+token.json
+
+# Temporary files (regenerated as needed)
+.tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
